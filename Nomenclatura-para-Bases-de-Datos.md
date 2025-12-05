@@ -1,3 +1,5 @@
+[Ver completo](https://chatgpt.com/s/t_69331c1c57008191bfd29b4c48779920)
+
 <h1><strong>📘 Estándar Oficial de Nomenclatura para Bases de Datos</strong></h1>
 <h2><strong>1. Objetivo</strong></h2>
 <p>Definir una convención uniforme para el nombrado de tablas, campos y estructuras relacionadas dentro de las bases de datos del sistema, garantizando consistencia, claridad, mantenibilidad y escalabilidad.</p>
